@@ -2,9 +2,9 @@
 
 **CISC 121 | Queen’s University**
 
-## 🎬 Demo Video (30–120 seconds)
+**Demo Video**
 
-**Demo video:** Add your video link here.
+https://screenapp.io/app/share/xlyzrQ-wddo5uWc_O9ZnXfJp <--- Demo Link
 
 In the video, show the simulator running, try changing a few budget values, and explain how to read the results and chart.
 
